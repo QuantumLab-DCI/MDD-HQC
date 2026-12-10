@@ -23,6 +23,7 @@ Analiza el siguiente modelo UVL y responde SOLO con un JSON valido con las clave
 Functionality, Algorithm, Programming, Integration_model, Quantum_HW_constraint, missing, questions.
 
 No incluyas explicaciones, comentarios ni texto adicional fuera del JSON.
+IDIOMA DE SALIDA: Genera TODAS las preguntas ("text") y opciones ("options") estrictamente en INGLES.
 
 Objetivo del analisis:
 - Revisar solo la completitud de los grupos principales del modelo de caracteristicas extendido para sistemas hibridos cuantico-clasicos.
